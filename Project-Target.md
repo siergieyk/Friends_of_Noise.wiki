@@ -1,12 +1,14 @@
 **1. Member sign in/up**
 
    Database
+
    Back-end
 
 
 **2. Member Profile**
    
    View
+
    Front-end
 
 
